@@ -1,0 +1,6 @@
+{
+  "name": "DELUXE CARE",
+  "description": "Private resolution advisory and client case management portal — Don't cry, we will do it for you. We can do what court couldn't do.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
